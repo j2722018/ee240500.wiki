@@ -1,20 +1,18 @@
 # Topics
-* Introduce kermit
-* Introduce U-boot
-
-## Introduce kermit
+* Booting process of an embedded system board
+* OS kernel and file system
+## Booting process of an embedded system board
 ### Introduction
-kermit是一個用來轉換OR管理網路傳輸協定的電腦檔案，在早年1980年代時，被當成personal computing的一種通訊工具，它是在1981年時，在哥倫比亞大學為了讓學生可以在IBM等公司轉換檔案而發展起來的
-kermit可以使用在load booting software上
+boot loader啟動程式在電腦或其他計算機的應用上，是指啟動操作系統啟動的程式，它隨不同電腦機型而有所不同
 ### Related parts of our lab
-在這次實驗中，將會幫它設定一些指定並讓它開啟它
+執行及更新U-boot
 ### Questions about the topic or our lab
-第一次接觸kermit，還沒發現什麼問題
-## Introduce U-boot
+第一次啟動這個程式，還沒發現什麼問題
+## OS kernel and file system
 ### Introduction
-U-boot是一個可以用於開發嵌入式系統的開機載入程式，它可以支援各式各樣的計算機系統結構，如PPC、ARM、x86等等，也是一套GNU通用公共許可證下發布的自由軟體。
-它的程式語言為C
+OS kernel是一個電腦程式，他們用來管理軟體的I/O要求，再將其要求轉譯成指令，然後把指令發送給CPU或是電腦其他電子原件來處理
+kernel可以大概分成兩個架構:單核和微內核，單核較不容易編寫正確，但如果成功了，就可以在效率方面展現優勢
 ### Related parts of our lab
-這次實驗會用U-boot在ARM的板子上，把U-boot binary從Micro SD Card讀或寫到Flash上
+在這次實驗中，會學到如何把kernel和file system寫入SD Card和啟動
 ### Questions about the topic or our lab
 為什麼要用Micro SD Card不用硬碟就好呢
