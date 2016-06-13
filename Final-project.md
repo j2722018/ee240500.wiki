@@ -8,7 +8,9 @@
 
 source code:
 超聲波的:http://learn.parallax.com/tutorials/language/propeller-c/propeller-c-simple-devices/sense-distance-ping
+
 紅外線的:http://learn.parallax.com/tutorials/robot/activitybot/activitybot/navigate-infrared-flashlights/build-ir-sensor-circuits
+
 Xbee的:lab11的2.5的code
 
 實作時主要遇到兩個問題:
@@ -24,19 +26,19 @@ Xbee的:lab11的2.5的code
 有展示出跟隨書本的功能以及輸入命令就會跑形狀的功能
 
 ## Code
-#include "simpletools.h"
-#include "servo.h"
-#include "fdserial.h"
-#include "wavplayer.h"
-#include "servodiffdrive.h"
-#include "ping.h"                             // Include ping header
-#include "abdrive.h"  
-#define PIN_SOUND       26 // pin for the speaker, default=26
-#define PIN_XBEE_RX      0
-#define PIN_XBEE_TX      1
-#define PIN_SERVO_LEFT  14
-#define PIN_SERVO_RIGHT 15
-#define PIN_SERVO_MID 16
+/#include "simpletools.h"
+/#include "servo.h"
+/#include "fdserial.h"
+/#include "wavplayer.h"
+/#include "servodiffdrive.h"
+/#include "ping.h"                             // Include ping header
+/#include "abdrive.h"  
+/#define PIN_SOUND       26 // pin for the speaker, default=26
+/#define PIN_XBEE_RX      0
+/#define PIN_XBEE_TX      1
+/#define PIN_SERVO_LEFT  14
+/#define PIN_SERVO_RIGHT 15
+/#define PIN_SERVO_MID 16
 
 int irLeft, irRight;                            // Global variables
 int distance, setPoint, errorVal, kp, speed;
